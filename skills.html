@@ -5,29 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-Content-Type-Options" content="nosniff">
     <meta http-equiv="X-Frame-Options" content="DENY">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' cdnjs.cloudflare.com cdn.jsdelivr.net 'unsafe-eval'; style-src 'self' fonts.googleapis.com cdnjs.cloudflare.com 'unsafe-inline'; font-src 'self' fonts.gstatic.com fonts.googleapis.com cdnjs.cloudflare.com; img-src 'self' data: https:; connect-src 'self' https://api.github.com https://vitals.vercel-insights.com">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' cdnjs.cloudflare.com cdn.jsdelivr.net; style-src 'self' fonts.googleapis.com cdnjs.cloudflare.com 'unsafe-inline'; font-src 'self' fonts.gstatic.com fonts.googleapis.com cdnjs.cloudflare.com; img-src 'self' data: https:; connect-src 'self' https://api.github.com https://vitals.vercel-insights.com">
     
     <!-- SEO Meta Tags -->
     <title>Skills | Faheem Akbar</title>
     <meta name="description" content="Skills including Python, Java, C++, JavaScript, MERN stack, Socket.io, cybersecurity tools, and expertise in full-stack development.">
     <meta name="keywords" content="Faheem Akbar, Skills, Python, Java, C++, JavaScript, MERN Stack, Cybersecurity, Full-Stack Development">
     <meta name="author" content="Faheem Akbar">
-    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="robots" content="noindex, follow">
     <meta name="revisit-after" content="7 days">
     <meta name="language" content="English">
     
-    <link rel="canonical" href="https://www.YOUR-DOMAIN.com/skills.html">
+    <link rel="canonical" href="https://faheemakbar.me/skills.html">
     
     <!-- Open Graph Meta Tags -->
     <meta property="og:title" content="Skills | Faheem Akbar - Cybersecurity Specialist & Full-Stack Developer">
     <meta property="og:description" content="My skills include Python, Java, C++, JavaScript, MERN stack, and cybersecurity tools.">
-    <meta property="og:image" content="https://www.YOUR-DOMAIN.com/assets/images/profile/profile_img.jpg">
-    <meta property="og:image:secure_url" content="https://www.YOUR-DOMAIN.com/assets/images/profile/profile_img.jpg">
+    <meta property="og:image" content="https://faheemakbar.me/assets/images/profile/profile_img.jpg">
+    <meta property="og:image:secure_url" content="https://faheemakbar.me/assets/images/profile/profile_img.jpg">
     <meta property="og:image:type" content="image/jpeg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Faheem Akbar - Skills">
-    <meta property="og:url" content="https://www.YOUR-DOMAIN.com/skills.html">
+    <meta property="og:url" content="https://faheemakbar.me/skills.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Faheem Akbar - Portfolio">
     <meta property="og:locale" content="en_US">
@@ -38,7 +36,7 @@
     <meta name="twitter:creator" content="@FaheemAkbar">
     <meta name="twitter:title" content="Skills | Faheem Akbar - Cybersecurity Specialist & Full-Stack Developer">
     <meta name="twitter:description" content="My skills include Python, Java, C++, JavaScript, MERN stack, and cybersecurity tools.">
-    <meta name="twitter:image" content="https://www.YOUR-DOMAIN.com/assets/images/profile/profile_img.jpg">
+    <meta name="twitter:image" content="https://faheemakbar.me/assets/images/profile/profile_img.jpg">
     <meta name="twitter:image:alt" content="Faheem Akbar - Skills">
     
     <!-- Theme Color and PWA Settings - Force Dark Theme -->
@@ -79,6 +77,9 @@
     <!-- Chart.js for data visualization -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <link rel="stylesheet" href="css/portfolio.css">
+<link rel="stylesheet" href="css/neon.css">
+<script defer src="js/enhance.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Faheem Akbar","url":"https://faheemakbar.me/","sameAs":["https://github.com/FaheemAkbar12","https://www.linkedin.com/in/iamfaheemakbar/"]}</script>
 </head>
 <body>
     <div id="vanta-bg"></div>
@@ -86,7 +87,7 @@
     <nav class="navbar">
         <div class="nav-container">
             <a href="index.html" class="nav-logo">
-                <img src="assets/images/profile/logo.png" alt="Faheem Akbar" class="logo-img" loading="eager" fetchpriority="high" width="50" height="50">
+                <img src="assets/images/profile/logo.webp" alt="Faheem Akbar" class="logo-img" loading="eager" fetchpriority="high" width="50" height="50">
                 <span class="logo-text">Faheem Akbar</span>
             </a>
             
@@ -287,7 +288,7 @@
         <div class="footer__container">
             <div class="footer__section">
                 <div class="footer__logo">
-                    <img src="assets/images/profile/logo.png" alt="Faheem Akbar Logo" class="footer-logo" loading="lazy" width="120" height="120">
+                    <img src="assets/images/profile/logo.webp" alt="Faheem Akbar Logo" class="footer-logo" loading="lazy" width="120" height="120">
                     <span class="footer-brand-name">Faheem Akbar</span>
                 </div>
                 <p class="footer-description">Full-Stack Software Engineer and Cybersecurity Specialist, delivering robust, secure, and scalable solutions across web, mobile, and desktop platforms. Proficient in C++, Java, Python, and Flutter, with a passion for innovative, high-performance applications.</p>
@@ -352,15 +353,9 @@
         <i class="fa-solid fa-paper-plane"></i>
     </button>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.cubes.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.dots.min.js" defer></script>
-    <script src="js/particle-bg.js" defer></script>
     <script src="assets/scripts/min/force-dark-theme.js"></script>
-    <script src="assets/scripts/min/main.min.js" defer></script>
     <script src="assets/scripts/min/header-animations.js" defer></script>
     <script src="assets/scripts/min/accessibility.js" defer></script>
-    <script src="assets/scripts/min/seo-enhancements.js" defer></script>
     <script src="assets/scripts/min/skill-tooltips.js" defer></script>
     <script src="assets/scripts/min/performance.js" defer></script>
     <script src="assets/scripts/min/navigation-fix.js" defer></script>

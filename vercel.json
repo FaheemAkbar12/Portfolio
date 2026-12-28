@@ -1,5 +1,5 @@
 {
-  "buildCommand": "npm run export",
+  "buildCommand": "npm run export && npm install --no-save --package-lock=false sharp@0.34.5 && node build-scripts/images.js",
   "outputDirectory": "public",
   "headers": [
     {
@@ -16,6 +16,10 @@
         {
           "key": "Referrer-Policy",
           "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
         }
       ]
     }

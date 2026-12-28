@@ -5,29 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-Content-Type-Options" content="nosniff">
     <meta http-equiv="X-Frame-Options" content="DENY">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' cdnjs.cloudflare.com cdn.jsdelivr.net 'unsafe-eval'; style-src 'self' fonts.googleapis.com cdnjs.cloudflare.com 'unsafe-inline'; font-src 'self' fonts.gstatic.com fonts.googleapis.com cdnjs.cloudflare.com; img-src 'self' data: https:; connect-src 'self' https://api.github.com https://vitals.vercel-insights.com">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' cdnjs.cloudflare.com cdn.jsdelivr.net; style-src 'self' fonts.googleapis.com cdnjs.cloudflare.com 'unsafe-inline'; font-src 'self' fonts.gstatic.com fonts.googleapis.com cdnjs.cloudflare.com; img-src 'self' data: https:; connect-src 'self' https://api.github.com https://vitals.vercel-insights.com">
     
     <!-- SEO Meta Tags -->
     <title>Faheem Akbar | Frontend & Data Science Portfolio</title>
     <meta name="description" content="Full-stack developer and data science enthusiast specializing in secure web applications, real-time systems, and cross-platform development.">
     <meta name="keywords" content="Faheem Akbar, Data Scientist, Full-Stack Developer, C++, Java, Python, Flutter, Web Development, Mobile Development, Machine Learning, Data Analysis, Software Engineer">
     <meta name="author" content="Faheem Akbar">
-    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="robots" content="noindex, follow">
     <meta name="revisit-after" content="7 days">
     <meta name="language" content="English">
     
-    <link rel="canonical" href="https://www.faheemakbar.me">
+    <link rel="canonical" href="https://faheemakbar.me">
     
     <!-- Open Graph Meta Tags -->
     <meta property="og:title" content="Faheem Akbar | Data Scientist & Full-Stack Developer">
     <meta property="og:description" content="Delivering secure, high-performance solutions with expertise in data science, machine learning, and full-stack development. Specializing in C++, Java, Python, Flutter, and modern web technologies.">
-    <meta property="og:image" content="https://www.YOUR-DOMAIN.com/assets/images/profile/profile_img.jpg">
-    <meta property="og:image:secure_url" content="https://www.YOUR-DOMAIN.com/assets/images/profile/profile_img.jpg">
+    <meta property="og:image" content="https://faheemakbar.me/assets/images/profile/profile_img.jpg">
+    <meta property="og:image:secure_url" content="https://faheemakbar.me/assets/images/profile/profile_img.jpg">
     <meta property="og:image:type" content="image/jpeg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Faheem Akbar - Data Scientist & Full-Stack Developer">
-    <meta property="og:url" content="https://www.YOUR-DOMAIN.com/">
+    <meta property="og:url" content="https://faheemakbar.me/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Faheem Akbar - Portfolio">
     <meta property="og:locale" content="en_US">
@@ -38,7 +36,7 @@
     <meta name="twitter:creator" content="@FaheemAkbar">
     <meta name="twitter:title" content="Faheem Akbar | Data Scientist & Full-Stack Developer">
     <meta name="twitter:description" content="Delivering secure, high-performance solutions with expertise in data science, machine learning, and full-stack development. Specializing in C++, Java, Python, and Flutter.">
-    <meta name="twitter:image" content="https://www.YOUR-DOMAIN.com/assets/images/profile/profile_img.jpg">
+    <meta name="twitter:image" content="https://faheemakbar.me/assets/images/profile/profile_img.jpg">
     <meta name="twitter:image:alt" content="Faheem Akbar - Data Scientist & Full-Stack Developer">
     
     <!-- Additional SEO Meta Tags -->
@@ -87,6 +85,9 @@
     <link rel="stylesheet" href="assets/styles/components/audit-fixes.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
 <link rel="stylesheet" href="css/portfolio.css">
+<link rel="stylesheet" href="css/neon.css">
+<script defer src="js/enhance.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Faheem Akbar","url":"https://faheemakbar.me/","sameAs":["https://github.com/FaheemAkbar12","https://www.linkedin.com/in/iamfaheemakbar/"]}</script>
 </head>
 <body>
     <!-- C-Matrix Loading Screen -->
@@ -119,7 +120,7 @@
     </div>
     
     <!-- Skip Loader Button -->
-    <button id="skip-loader-btn" class="skip-loader-btn" aria-label="Skip loading animation (available in 2 seconds)" tabindex="0" disabled>
+    <button id="skip-loader-btn" class="skip-loader-btn" aria-label="Skip loading animation" tabindex="0" disabled>
         Skip <i class="fas fa-forward"></i>
     </button>
 
@@ -132,7 +133,7 @@
     <nav class="navbar">
         <div class="nav-container">
             <a href="index.html" class="nav-logo">
-                <img src="assets/images/profile/logo.png" alt="Faheem Akbar" class="logo-img" loading="eager" fetchpriority="high" width="50" height="50">
+                <img src="assets/images/profile/logo.webp" alt="Faheem Akbar" class="logo-img" loading="eager" fetchpriority="high" width="50" height="50">
                 <span class="logo-text">Faheem Akbar</span>
             </a>
             
@@ -162,21 +163,12 @@
                 <div class="hero-text">
                     <h1 class="hero-title">Hi, I'm <span class="text-primary">Faheem Akbar</span></h1>
                     <div class="hero-title-separator"></div>
-                    <div class="hero-subtitle professional-tagline" role="doc-subtitle">
-                        <span class="tagline-highlight">Full-Stack Developer</span>
-                        <span class="tagline-separator" aria-hidden="true">|</span>
-                        <span class="tagline-highlight">Flutter & Web Specialist</span>
-                        <span class="tagline-separator" aria-hidden="true">|</span>
-                        <span class="tagline-highlight">Data Science Enthusiast</span>
-                        <span class="tagline-separator" aria-hidden="true">|</span>
-                        <span class="tagline-highlight">Problem Solver</span>
-                    </div>
-                    <p class="hero-description">
-                        I build web and mobile apps that help people navigate public services, study and research legal questions.
-                    </p>
+                    <div id="typed-role" aria-label="Full-stack developer, AI and data science enthusiast, cybersecurity explorer">Full-Stack Developer</div>
+                    <p class="hero-description">I build web and mobile apps that help people navigate public services, learn from lectures and research legal questions.</p>
                     
                     <div class="hero-buttons">
                         <a href="projects.html" class="btn btn-primary">View Projects</a>
+<a class="btn btn-secondary" href="contact.html">Hire Me</a>
                         <a href="assets/documents/Resume(CV).pdf" class="btn btn-resume" target="_blank" rel="noopener noreferrer" download="Faheem-Akbar-Resume.pdf">
                             <i class="fas fa-download"></i><span>Resume</span>
                         </a>
@@ -185,7 +177,7 @@
                 
                 <div class="hero-image">
                     <div class="profile-card">
-                        <img src="assets/images/profile/profile_img.jpg" alt="Faheem Akbar - Data Scientist and Full-Stack Developer" class="profile-img" width="180" height="180" loading="eager" fetchpriority="high">
+                        <img src="assets/images/profile/profile_img.webp" alt="Faheem Akbar - Data Scientist and Full-Stack Developer" class="profile-img" width="180" height="180" loading="eager" fetchpriority="high">
                     </div>
                 </div>
             </div>
@@ -550,7 +542,7 @@ I am continuously learning and exploring new technologies, with the goal of grow
         <div class="footer__container">
             <div class="footer__section">
                 <div class="footer__logo">
-                    <img src="assets/images/profile/logo.png" alt="Faheem Akbar Logo" class="footer-logo" loading="lazy" width="120" height="120">
+                    <img src="assets/images/profile/logo.webp" alt="Faheem Akbar Logo" class="footer-logo" loading="lazy" width="120" height="120">
                     <span class="footer-brand-name">Faheem Akbar</span>
                 </div>
                 <p class="footer-description">Full-Stack Software Engineer and Data Scientist, delivering robust, secure, and scalable solutions across web, mobile, and desktop platforms. Proficient in C++, Java, Python, and Flutter, with a passion for innovative, high-performance applications.</p>
@@ -612,15 +604,9 @@ I am continuously learning and exploring new technologies, with the goal of grow
     </button>
 
     <script src="assets/scripts/boot-loader.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.cubes.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.dots.min.js" defer></script>
-    <script src="js/particle-bg.js" defer></script>
     <script src="assets/scripts/min/force-dark-theme.js"></script>
-    <script src="assets/scripts/min/main.min.js" defer></script>
     <script src="assets/scripts/min/header-animations.js" defer></script>
     <script src="assets/scripts/min/accessibility.js" defer></script>
-    <script src="assets/scripts/min/seo-enhancements.js" defer></script>
     <script src="assets/scripts/min/skill-tooltips.js" defer></script>
     <script src="assets/scripts/min/testimonials.js" defer></script>
     <script src="assets/scripts/min/performance.js" defer></script>
@@ -630,7 +616,6 @@ I am continuously learning and exploring new technologies, with the goal of grow
     <script src="js/glitch-text.js" defer></script>
     <script src="js/fab-message.js" defer></script>
     <script src="js/coming-soon-modal.js" defer></script>
-    <script src="js/hacker-terminal.js" defer></script>
     <script src="assets/scripts/education-achievements.js" defer></script>
     <script src="js/easter-egg.js" defer></script>
     <script src="js/self-explaining-system.js" defer></script>

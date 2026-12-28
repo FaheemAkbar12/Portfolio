@@ -1,0 +1,49 @@
+body .navbar{background:rgba(5,12,27,.91)!important;backdrop-filter:blur(16px);border-bottom:1px solid #00eaff30}
+.navbar .nav-link[aria-current]{color:#00eaff!important;text-shadow:0 0 16px #00eaff66}
+:focus-visible{outline:2px solid #00eaff!important;outline-offset:4px}
+body .hero{background-color:#090f20;background-image:linear-gradient(#00eaff08 1px,transparent 1px),linear-gradient(90deg,#00eaff08 1px,transparent 1px);background-size:42px 42px}
+.hero .hero-description{line-height:1.72!important;max-width:54ch;color:#c6d5e8!important}
+.hero #typed-role{display:block;color:#ff7979;font:600 clamp(17px,2vw,26px)/1.4 Inter,sans-serif;min-height:2.8em}
+#typed-role:after{content:'_';color:#00eaff}
+.hero .profile-card .profile-img{width:clamp(190px,20vw,264px)!important;height:auto!important;aspect-ratio:1;object-fit:cover;box-shadow:0 0 0 6px #071428,0 0 0 7px #00eaff80,0 0 38px #00eaff55!important}
+body .hero-buttons{display:flex;flex-wrap:wrap;gap:14px}
+.hero-buttons .btn{min-height:48px;transition:transform .2s,box-shadow .2s}
+.hero-buttons .btn:hover{transform:translateY(-3px);box-shadow:0 0 22px #00eaff45}
+body .hacker-terminal-container{height:auto!important;max-height:none!important;display:block!important;pointer-events:auto;position:relative;z-index:3}
+#hacker-terminal{height:auto!important;min-height:94px!important;padding:16px!important;font:15px/1.6 monospace;color:#a5ffda;overflow-wrap:anywhere}
+#hacker-terminal form,.neon-filters{display:flex;align-items:center;gap:10px;margin-top:10px}
+#hacker-terminal input{min-width:0;flex:1;border:0;border-bottom:1px solid #305968;background:transparent;color:white;padding:7px;font:inherit}
+.neon-filters{flex-wrap:wrap;justify-content:center;margin:36px 0}
+.neon-filters button,.neon-modal button,#hacker-terminal button,.cert-details,.case-link,.deck button{padding:9px 14px;background:#0b1b30;border:1px solid #00eaff66;color:#77f6ff;border-radius:7px;font:600 14px/1.5 Inter,sans-serif;cursor:pointer}
+.neon-filters [aria-pressed=true],.deck button:hover,#hacker-terminal button:hover{background:#00eaff;color:#071021}
+.cert-details{margin:8px 0 0 8px}
+.neon-modal{margin:auto;max-width:min(90%,530px);padding:30px;background:#0b1326;color:white;border:1px solid #00eaff;border-radius:16px}
+.neon-modal>*{margin:10px!important}
+.neon-modal::backdrop{background:#020717dc}
+[hidden]{display:none!important}
+body .deck{border-color:#00eaff40;background:#0c1426}
+body .deck a,#hacker-terminal a,.case-link{color:#00eaff}
+body .deck article{background:#101f36}
+.case-link{display:inline-block;margin-top:15px}
+.project-card .project-description{line-height:1.65;color:#ced8ed}
+.project-card:focus-within{outline:1px solid cyan}
+.project-card .diagram{display:grid;place-items:center;height:100%;min-height:190px;background:radial-gradient(circle,#153658,#070e20);color:#00eaff;font:700 29px Orbitron,sans-serif;text-align:center}
+.diagram span{font:14px monospace;color:#bad8ed}
+.activity{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;max-width:480px;margin:18px 0}
+.activity i{background:#172c43;aspect-ratio:1;border-radius:3px}
+.activity i[data-n="1"]{background:#168592}.activity i[data-n="2"]{background:#00eaff}
+footer.footer{padding-block:34px}
+@media(max-width:768px){
+body .hero .profile-card .profile-img{width:154px!important}
+body .hero .profile-card{width:200px!important;height:200px!important}
+body .hero .hero-text{text-align:center!important}
+body .hero .hero-title{font-size:clamp(27px,7.8vw,42px)!important;line-height:1.3!important}
+body .hero .hero-description{font-size:16px!important;margin:12px auto!important}
+body .hero-buttons{justify-content:center!important;gap:9px!important}
+body .hero-buttons .btn{padding:11px 13px!important;font-size:13px!important;min-width:0!important;width:auto!important}
+body .hacker-terminal-container{width:100%!important;margin:24px auto!important}
+body .deck{margin:18px auto;width:92%}
+body .deck .tiles{grid-template-columns:minmax(0,1fr)}
+body .deck input{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important;scroll-behavior:auto!important}}

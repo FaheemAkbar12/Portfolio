@@ -9,10 +9,10 @@
 
     // Configuration
     const STORAGE_KEY = 'matrixLoaderShown';
-    const TOTAL_DURATION = 2500; // 2.5 seconds
-    const MAX_DURATION = 3000; // Hard timeout failsafe
-    const SKIP_BUTTON_DELAY = 2000; // Show skip button after 2 seconds
-    const FADE_OUT_DURATION = 600; // Fade out transition duration
+    const TOTAL_DURATION = 1250;
+    const MAX_DURATION = 1700; // Hard timeout failsafe
+    const SKIP_BUTTON_DELAY = 100;
+    const FADE_OUT_DURATION = 220; // Fade out transition duration
     
     // CS/Security terms for matrix animation (cybersecurity focused)
     const MATRIX_TERMS = [
