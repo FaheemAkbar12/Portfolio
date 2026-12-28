@@ -16,10 +16,15 @@
         {
           "key": "Referrer-Policy",
           "value": "strict-origin-when-cross-origin"
-        },
+        }
+      ]
+    },
+    {
+      "source": "/api/github",
+      "headers": [
         {
-          "key": "X-Robots-Tag",
-          "value": "noindex"
+          "key": "Access-Control-Allow-Origin",
+          "value": "https://faheemakbar.me"
         }
       ]
     }
