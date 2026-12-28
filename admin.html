@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Portfolio editor</title><link rel="stylesheet" href="css/portfolio.css"></head>
+<body class="editor"><main class="deck"><a href="/">← Portfolio</a><h1>Portfolio editor</h1>
+<p id="status" role="status"></p>
+<form id="login"><label>Email<input type="email" required autocomplete="username"></label>
+<label>Password<input type="password" required autocomplete="current-password"></label>
+<button>Continue</button></form>
+<form id="verify" hidden><label>Authenticator code<input required inputmode="numeric" pattern="[0-9]{6}" autocomplete="one-time-code"></label><button>Verify</button></form>
+<section id="panel" hidden><button id="logout">Sign out</button>
+<h2>Publish an update</h2><form id="edit">
+<select aria-label="Section"><option>project</option><option>certificate</option><option>skill</option><option>headline</option><option>resume</option></select>
+<input placeholder="Title" aria-label="Title" required maxlength="120">
+<textarea placeholder="Description or case study" aria-label="Description" maxlength="3000"></textarea>
+<input type="url" placeholder="https://…" aria-label="Public link">
+<button>Save</button><button type="reset">Clear</button></form>
+<form id="upload"><label>Publish public resume (PDF up to 2 MiB)<input type="file" required accept="application/pdf"></label><button>Upload and publish</button></form><div id="items"></div><h2>Inbox · latest 100</h2><div id="inbox"></div></section></main>
+<script src="js/admin.js"></script></body></html>
