@@ -387,7 +387,6 @@
     function setupClickObserver() {
         document.addEventListener('click', (e) => {
             state.interactionCount++;
-            resetIdleTimer();
 
             // Check if clicked element matches any explanation selector
             EXPLANATIONS.forEach(exp => {
@@ -429,7 +428,7 @@
         }
 
         // Listen for user activity
-        ['mousemove', 'keydown', 'scroll', 'touchstart'].forEach(eventType => {
+        ['mousemove', 'keydown', 'scroll', 'touchstart', 'click'].forEach(eventType => {
             window.addEventListener(eventType, onActivity, { passive: true, once: false });
         });
 

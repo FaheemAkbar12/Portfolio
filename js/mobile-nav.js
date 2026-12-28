@@ -24,7 +24,10 @@
 
         // Set initial ARIA state for accessibility
         navToggle.setAttribute('aria-expanded', 'false');
-        navMenu.setAttribute('aria-hidden', 'true');
+        const desktop=matchMedia('(min-width:769px)')
+        const sync=()=>navMenu.setAttribute('aria-hidden',String(!desktop.matches && !navMenu.classList.contains('active')))
+        desktop.addEventListener('change',sync)
+        sync()
 
     /**
      * Toggle mobile menu
@@ -62,7 +65,7 @@
         navToggle.setAttribute('aria-expanded', 'false');
         
         // Reset focus management
-        navMenu.setAttribute('aria-hidden', 'true');
+        sync();
         navLinks.forEach(link => {
             link.tabIndex = -1;
             // Ensure pointer events always work
